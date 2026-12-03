@@ -68,9 +68,9 @@ export const automation = {
   title: 'AI automations',
   summary:
     'Workflows that take the repeat work off your plate. A content automation finds what’s getting views in your niche, writes and designs on-brand posts, and has new ones ready every day.',
-  // Total views across the content automation's posts. The real total was about 150,000 on Nov 18, 2026;
-  // Jacob chose to ship 500,000 on Nov 19, expecting it to get there. Keep it in line with the real count.
-  stat: 500000,
+  // Total views across the content automation's posts (@backthenfacts on TikTok). The real total was
+  // just over 4,000,000 on Dec 2, 2026; Jacob chose to ship 5,000,000. Keep it in line with the real count.
+  stat: 5000000,
   statLabel: 'organic views for a product',
   highlights: ['$0 in ads', 'New posts every day', 'Facts checked against real sources'],
   steps: ['Find what’s trending', 'Research', 'Write and design', 'Ready to post'],
